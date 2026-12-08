@@ -1,0 +1,194 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, con quantità e stato di conservazione.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Consulta gli arredi registrati per ambiente e verifica le quantità e lo stato.",
+      "metrics": [
+        {
+          "label": "Aule censite",
+          "value": "8"
+        },
+        {
+          "label": "Arredi totali",
+          "value": "146"
+        },
+        {
+          "label": "In buono stato",
+          "value": "112"
+        },
+        {
+          "label": "Da verificare",
+          "value": "12"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Lumo",
+          "Sedute",
+          "Sedia impilabile",
+          ",",
+          "—"
+        ],
+        [
+          "Aula Vela",
+          "Tavoli",
+          "Banco singolo",
+          "18",
+          "Buono"
+        ],
+        [
+          "Aula Nubi",
+          "Contenitori",
+          "Armadio basso",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Aula Riva",
+          "Sedute",
+          "Sedia impilabile",
+          "20",
+          "Buono"
+        ],
+        [
+          "Aula Bosco",
+          "Tavoli",
+          "Tavolo modulare",
+          "4",
+          "Discreto"
+        ],
+        [
+          "Aula Alba",
+          "Contenitori",
+          "Scaffale metallico",
+          "3",
+          "Buono"
+        ],
+        [
+          "Aula Prisma",
+          "Sedute",
+          "Sedia con braccioli",
+          "16",
+          "Da riparare"
+        ],
+        [
+          "Aula Lumo",
+          "Tavoli",
+          "Banco singolo",
+          "18",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "dotazioni-speciali",
+      "title": "Dotazioni speciali",
+      "description": "Inventario di lavagne, attrezzature e arredi condivisi tra le aule.",
+      "metrics": [
+        {
+          "label": "Voci registrate",
+          "value": "8"
+        },
+        {
+          "label": "In buono stato",
+          "value": "5"
+        },
+        {
+          "label": "Da riparare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Vela",
+          "Didattica",
+          "Lavagna mobile",
+          "1",
+          "Buono"
+        ],
+        [
+          "Aula Nubi",
+          "Didattica",
+          "Lavagna magnetica",
+          "2",
+          "Discreto"
+        ],
+        [
+          "Aula Riva",
+          "Attrezzature",
+          "Carrello audiovisivi",
+          "1",
+          "Da riparare"
+        ],
+        [
+          "Aula Bosco",
+          "Sedute",
+          "Sedia ergonomica",
+          "2",
+          "Buono"
+        ],
+        [
+          "Aula Alba",
+          "Contenitori",
+          "Mobile per materiali",
+          "1",
+          "Buono"
+        ],
+        [
+          "Aula Prisma",
+          "Didattica",
+          "Leggio regolabile",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Aula Lumo",
+          "Attrezzature",
+          "Carrello per strumenti",
+          "1",
+          "Buono"
+        ],
+        [
+          "Aula Vela",
+          "Contenitori",
+          "Scaffale per materiali",
+          "2",
+          "Da riparare"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
